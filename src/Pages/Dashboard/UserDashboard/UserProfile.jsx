@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import UseUser from "../../../Hook/UseUser";
 import { AuthContext } from "../../../Provider/AuthProvider";
-import { FaUser, FaEnvelope, FaAward } from "react-icons/fa"; // Importing React Icons
+import { FaUser, FaEnvelope, FaAward, FaUserShield } from "react-icons/fa"; // Importing React Icons
 import SectionTitle from "../../Shared/SectionTitle/SectionTitle";
 
 const UserProfile = () => {
@@ -33,6 +33,10 @@ const UserProfile = () => {
                         <p className="text-gray-600 text-lg flex items-center space-x-2">
                             <FaEnvelope className="text-xl text-indigo-600" />
                             <span>{currentUser.email}</span>
+                        </p>
+                        <p className="text-gray-600 text-lg flex items-center space-x-2">
+                            <FaUserShield className="text-xl text-indigo-600" />
+                            <span>{currentUser.role || 'user'}</span>
                         </p>
                     </div>
                 </div>
